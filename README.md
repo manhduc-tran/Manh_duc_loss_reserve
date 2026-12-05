@@ -69,7 +69,6 @@ Full methodology, formulas, assumptions, and limitations are documented in [`Los
 
 - **Microsoft Excel** — data cleaning, company screening (COUNTIF/COUNTIFS/SUMIFS formulas), loss triangle construction, development factor calculation, PivotTables and charts
 - **Microsoft Word** — final report
-- **Python** - checking data
 ## Limitations
 
 The Chain Ladder method assumes stable development patterns and sufficient claim volume; it may be less reliable for long-tailed lines of business, newly established insurers, or companies undergoing rapid change. See the full report for a detailed discussion of assumptions and limitations.
