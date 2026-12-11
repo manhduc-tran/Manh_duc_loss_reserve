@@ -239,19 +239,11 @@ WAPE decreases from 7.63% in 2003 to 2.81% in 2007. Differences in the number of
 
 | File | Description |
 |---|---|
-| [PP_Auto_Data_Clean.xlsx](./PP_Auto_Data_Clean.xlsx) | Original analysis workbook |
-| [Loss_Reserve_Report.docx](./Loss_Reserve_Report.docx) | Original actuarial report |
+| Company_Screening.xlsx | Revised company screening and data quality assessment |
+| Loss_reserving_backtesting.xlsx | Paid Chain Ladder, IBNR, Reserve Adequacy and Reserve Backtesting |
+| Rolling_Backtesting.R | Custom R implementation of one-year-ahead rolling backtesting |
+| StateFarm_Backtesting.xlsx | Detailed predictions and model evaluation results |
 | [README.md](./README.md) | Updated project documentation |
-
-### Updated deliverables pending upload
-
-| File | Description |
-|---|---|
-| `Company_Screening_Revised.xlsx` | Revised company screening and data quality assessment |
-| `PP_Auto_Data_Reserve_Backtesting.xlsx` | Paid Chain Ladder, IBNR, Reserve Adequacy and Reserve Backtesting |
-| `Rolling_Backtesting.R` | Custom R implementation of one-year-ahead rolling backtesting |
-| `StateFarm_Backtesting.xlsx` | Detailed predictions and model evaluation results |
-| Updated actuarial report | Revised methodology, results and limitations |
 
 ## 10. Reproducing the Analysis
 
